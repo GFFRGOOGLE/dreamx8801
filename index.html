@@ -39,8 +39,8 @@ header{position:sticky;top:0;z-index:50;background:rgba(18,22,28,.88);backdrop-f
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:700;letter-spacing:.02em}
 .brand-mark{width:30px;height:30px;border:1px solid var(--copper);display:grid;place-items:center;color:var(--copper);font-family:"Cascadia Mono",Consolas,monospace;font-size:13px;transform:rotate(-3deg)}
 .nav-links{display:flex;align-items:center;gap:22px}
-.nav-links a{color:var(--muted);text-decoration:none;font-size:14px;border-bottom:1px solid transparent;padding:4px 0;transition:color .2s,border-color .2s}
-.nav-links a:hover,.nav-links a:focus-visible,.nav-links a.active{color:var(--ink);border-color:var(--copper)}
+.nav-links a:not(.nav-cta){color:var(--muted);text-decoration:none;font-size:14px;border-bottom:1px solid transparent;padding:4px 0;transition:color .2s,border-color .2s}
+.nav-links a:not(.nav-cta):hover,.nav-links a:not(.nav-cta):focus-visible,.nav-links a:not(.nav-cta).active{color:var(--ink);border-color:var(--copper)}
 .nav-cta{display:inline-flex;align-items:center;gap:8px;padding:9px 14px;border:1px solid var(--line-strong);text-decoration:none;font-size:13px;color:var(--ink);transition:border-color .2s,background .2s}
 .nav-cta:hover,.nav-cta:focus-visible{border-color:var(--copper);background:var(--copper-soft)}
 .dot{width:7px;height:7px;border-radius:50%;background:var(--teal);box-shadow:0 0 0 4px rgba(89,182,170,.12)}
