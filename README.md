@@ -5,7 +5,7 @@
 Открыть: https://gffrgoogle.github.io/dreamx8801/
 
 - `index.html` — весь сайт: разметка, стили и скрипт.
-- Проекты ведут на живые сайты: WiFi2BT, ХАХАХА, DeepSeek для Windows, AI-помощник.
+- Проекты ведут на живые сайты: WiFi2BT, ХАХАХА, DeepSeek для Windows.
 - Связь — через GitHub Issues репозитория.
 - BEBRA-MAXIMUM и ИИ-бот для Minecraft удалены с сайта.
 
